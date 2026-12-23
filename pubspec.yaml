@@ -1,0 +1,39 @@
+name: house_expenses
+description: Track what a house build costs, offline.
+publish_to: none
+
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.8
+  intl: ^0.20.3
+  file_picker: ^13.6.3
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Barlow
+      fonts:
+        - asset: fonts/Barlow-Regular.ttf
+        - asset: fonts/Barlow-SemiBold.ttf
+          weight: 600
+    - family: BarlowCondensed
+      fonts:
+        - asset: fonts/BarlowCondensed-Bold.ttf
+          weight: 700
